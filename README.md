@@ -37,26 +37,6 @@ passop/
     └── tailwind.config.js
 ```
 
-## How to Run Locally
-
-### 1. Backend
-```bash
-cd backend
-npm install
-cp .env.example .env    # update MongoDB URI if needed
-npm start
-```
-Backend runs on `http://localhost:3000`.
-
-### 2. Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Frontend runs on `http://localhost:5173` (default Vite port).
-
-**Note:** Make sure MongoDB is running locally (or update `MONGODB_URI` in `.env` to point to a MongoDB Atlas cluster) before starting the backend.
 
 ## Known Limitations (Demo Project)
 - Passwords are stored in plaintext in the database — this is a learning/demo project, **not** production-ready security practice. A real password manager would encrypt passwords at rest.
